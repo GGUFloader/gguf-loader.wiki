@@ -18,7 +18,7 @@
 ---
 
 
-A beginner-friendly, privacy-first desktop application for running large language models locally on Windows. Run models like Mistral, LLaMA, DeepSeek, and others in GGUF format with zero setup required.
+A beginner-friendly, privacy-first desktop application for running gpt oss models  locally on Windows. Run models like Mistral, LLaMA, DeepSeek, and others in GGUF format with zero setup required.
 
 ## Download EXE file for Windows
 [![Download GGUF Loader v2.0.1](https://img.shields.io/badge/Download%20GGUF%20Loader-v2.0.1-blue?style=for-the-badge&logo=github)](https://github.com/GGUFloader/gguf-loader/releases/download/v2.0.1/GGUFLoader.2.0.1.exe
@@ -48,7 +48,22 @@ Works on Windows, Linux, and macOS.
 ## 🔽 Download GGUF Models
 
 > ⚡ Click a link below to download the model file directly (no Hugging Face page in between).
+### 🧠 GPT-OSS Models (Open Source GPTs)
 
+> High-quality, Apache 2.0 licensed, reasoning-focused models for local/enterprise use.
+
+#### 🧠 GPT-OSS 120B (Dense)
+
+- [⬇️ Download Q4_K (46.2 GB)](https://huggingface.co/lmstudio-community/gpt-oss-120b-GGUF/resolve/main/gpt-oss-120b-MXFP4-00001-of-00002.gguf)
+
+
+#### 🧠 GPT-OSS 20B (Dense)
+
+- [⬇️ Download Q4_K (7.34 GB)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf)
+
+
+
+---
 ### 🧠 Mistral-7B Instruct
 
 - [⬇️ Download Q4_0 (4.23 GB)](https://huggingface.co/TheBloke/Mistral-7B-Instruct-v0.1-GGUF/resolve/main/mistral-7b-instruct-v0.1.Q4_0.gguf)
@@ -69,13 +84,13 @@ Works on Windows, Linux, and macOS.
 - [⬇️ Download Q4_0 (4.68 GB)](https://huggingface.co/TheBloke/Llama-3-8B-Instruct-GGUF/resolve/main/llama-3-8b-instruct.Q4_0.gguf)
 - [⬇️ Download Q6_K (6.91 GB)](https://huggingface.co/TheBloke/Llama-3-8B-Instruct-GGUF/resolve/main/llama-3-8b-instruct.Q6_K.gguf)
 
+
 ---
 
 ### 🗂️ More Model Collections
 
 - [🧠 TheBloke’s GGUF Model Collection](https://local-ai-zone.github.io)
 - [🌍 GGUF Community Collection](https://local-ai-zone.github.io)
-
 
 ## Development Roadmap
 
